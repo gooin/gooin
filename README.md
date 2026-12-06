@@ -1,34 +1,69 @@
-## Hi there 👋, I'm Yan Zhitao .
-[![](https://img.shields.io/website?color=0ab9e6&style=flat-square&up_message=vyzt.dev&down_message=vyzt.dev&url=https%3A%2F%2Fvyzt.dev)](https://vyzt.dev)
+<div align="center">
 
-- 🖥️ Frontend Developer
-- 🔭 Working on GIS's `Data Visualization`
-- 🏃 Love running! The goal now is to complete a ~~3:30~~ 3:20 marathon. View my [Strava](https://www.strava.com/athletes/84396978)
+# Hi there 👋, I'm Yan Zhitao
 
-### Garmin DailySync
- [Garmin DailySync](https://dailysync.vyzt.dev/), join our Strava Club: [FourTimes](https://www.strava.com/clubs/dailysync) 
- 
+**Frontend & Full-Stack Developer · GIS Data Visualization · Marathon Runner**
 
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=gooin&show_icons=true&icon_color=805AD5&text_color=000&bg_color=ffffff&hide_title=true" />
+[![Website](https://img.shields.io/website?color=0ab9e6&label=Blog&style=flat-square&up_message=vyzt.dev&down_message=vyzt.dev&url=https%3A%2F%2Fvyzt.dev)](https://vyzt.dev)
+[![DailySync](https://img.shields.io/badge/Garmin-DailySync-007ACC?style=flat-square&logo=garmin&logoColor=white)](https://dailysync.vyzt.dev/)
+[![Strava](https://img.shields.io/badge/Strava-Athlete-FC4C02?style=flat-square&logo=strava&logoColor=white)](https://www.strava.com/athletes/84396978)
+[![Strava Club](https://img.shields.io/badge/Strava%20Club-FourTimes-FC4C02?style=flat-square&logo=strava&logoColor=white)](https://www.strava.com/clubs/dailysync)
 
+</div>
 
-### 𝗠𝘆 𝗧𝗲𝗰𝗸 𝗦𝘁𝗮𝗰𝗸
+---
 
-![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=flat-square&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
-![TypeScript](https://img.shields.io/badge/-TypeScript-%23F7DF1C?style=flat-square&logo=typescript&logoColor=000000&labelColor=%2366ccff&color=%233178C6)
-![React](https://img.shields.io/badge/-React-%23282C34?style=flat-square&logo=react)
-![WebGL](https://img.shields.io/badge/-WebGL-%23990000?style=flat-square&logo=webgl&logoColor=ffffff)
+### 🧑‍💻 About Me
 
+- 🖥️ **Frontend & Full-Stack Developer** — Building interactive web apps, mobile apps, and cloud-native backends
+- 🌍 **GIS & Data Visualization** — Exploring spatial data rendering, GPS track analysis, and WebGL visualizations
+- 🏃 **Runner** — Chasing a ~~3:30~~ **3:20** marathon on [Strava](https://www.strava.com/athletes/84396978)
 
-![Webpack](https://img.shields.io/badge/-Webpack-%232C3A42?style=flat-square&logo=webpack)
-![Git](https://img.shields.io/badge/-Git-%23F05032?style=flat-square&logo=git&logoColor=%23ffffff)
-![VS Code](https://img.shields.io/badge/-VSCode-%23007ACC?style=flat-square&logo=visual-studio-code)
-![WebStorm](https://img.shields.io/badge/-WebStrom-%23000000?style=flat-square&logo=webstorm&logoColor=ffffff)
+---
 
+### 🚀 Featured Projects
 
-###  📊 𝗠𝘆 Weekly development breakdown
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **Garmin DailySync** | Cross-platform Garmin activity sync, GPS track & heatmap visualization platform | [App](https://dailysync.vyzt.dev/) · [Web](https://github.com/gooin/daily-sync-frontend-reborn) · [Mobile (Expo)](https://github.com/gooin/daily-sync-mobile) |
+| **DailySync Heatmap Engine** | High-performance GPS track ingestion and heatmap tile rendering powered by FastAPI & Datashader | [Repo](https://github.com/gooin/daily-sync-heatmap-engine) |
+| **DailySync Serverless** | Backend services built with TypeScript on Cloudflare Workers | [Repo](https://github.com/gooin/daily-sync-backend-cf-serverless) |
+| **PSEQSL** | Amateur radio QSL card & logbook frontend | [Repo](https://github.com/gooin/pseqsl-frontend) |
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend & Mobile**
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1C?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![WebGL](https://img.shields.io/badge/-WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+
+**Backend, Cloud & Tools**
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![WebStorm](https://img.shields.io/badge/-WebStorm-000000?style=flat-square&logo=webstorm&logoColor=white)
+
+---
+
+### 📈 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gooin&show_icons=true&icon_color=805AD5&theme=transparent&hide_border=true&hide_title=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gooin&layout=compact&theme=transparent&hide_border=true" />
+</div>
+
+### 📊 Weekly Development Breakdown
+
 <!--START_SECTION:waka-->
 
 ```txt
