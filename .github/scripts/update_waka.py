@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch WakaTime last_7_days stats (languages, AI coding, models, editors) and update README.md."""
+"""Fetch WakaTime last_7_days stats (languages & AI coding summary) and update README.md."""
 
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ def make_bar(percent: float, width: int = BAR_WIDTH) -> str:
 
 def format_row(label: str, metric: str, percent: float) -> str:
     bar = make_bar(percent)
-    return f"{label:<20} {metric:<18} {bar}  {percent:05.2f} %"
+    return f"{label:<14} {metric:<16} {bar}  {percent:05.2f} %"
 
 
 def fetch_stats(token: str) -> dict:
@@ -54,19 +54,18 @@ def build_section(data: dict) -> str:
     sessions = data.get("ai_sessions", 0)
     prompts = data.get("ai_prompt_events_total", 0)
 
-    lines: list[str] = [
-        f"⏱️ Last 7 Days: {total}  |  Daily Avg: {daily}  |  🤖 AI Sessions: {sessions}  |  💬 Prompts: {prompts}",
-        "",
-        "Languages:",
-    ]
+    summary = (
+        f"> ⏱️ **Last 7 Days:** {total} · **Daily Avg:** {daily} · "
+        f"🤖 **AI Sessions:** {sessions} · 💬 **Prompts:** {prompts}"
+    )
 
+    lines: list[str] = ["Languages:"]
     langs = [x for x in data.get("languages", []) if x.get("name") != "Other"]
     if not langs:
         langs = data.get("languages", [])
     for item in langs[:5]:
-        lines.append(format_row(item["name"][:20], item["text"], float(item.get("percent", 0))))
+        lines.append(format_row(item["name"][:14], item["text"], float(item.get("percent", 0))))
 
-    # AI vs Human section
     ai_add = int(data.get("ai_additions") or 0)
     human_add = int(data.get("human_additions") or 0)
     total_add = ai_add + human_add
@@ -83,25 +82,8 @@ def build_section(data: dict) -> str:
             lines.append(format_row("AI Lines", f"{ai_add:,} lines", ai_pct))
             lines.append(format_row("Human Lines", f"{human_add:,} lines", human_pct))
 
-    # AI Model Breakdown
-    models = [m for m in data.get("ai_model_breakdown", []) if int(m.get("lines") or 0) > 0]
-    if models:
-        total_model_lines = sum(int(m["lines"]) for m in models)
-        lines.extend(["", "AI Models (by Lines):"])
-        for m in models[:5]:
-            m_lines = int(m["lines"])
-            pct = (m_lines / total_model_lines * 100.0) if total_model_lines > 0 else 0.0
-            lines.append(format_row(m["name"][:20], f"{m_lines:,} lines", pct))
-
-    # Editors
-    editors = data.get("editors", [])
-    if editors:
-        lines.extend(["", "Editors:"])
-        for ed in editors[:5]:
-            lines.append(format_row(ed["name"][:20], ed["text"], float(ed.get("percent", 0))))
-
     block = "\n".join(lines)
-    return f"<!--START_SECTION:waka-->\n\n```txt\n{block}\n```\n\n<!--END_SECTION:waka-->"
+    return f"<!--START_SECTION:waka-->\n\n{summary}\n\n```txt\n{block}\n```\n\n<!--END_SECTION:waka-->"
 
 
 def update_readme(section: str) -> bool:
