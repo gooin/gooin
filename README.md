@@ -26,7 +26,7 @@
 | Project | Description | Links |
 | :--- | :--- | :--- |
 | **DailySync** | Cross-platform workout sync across Garmin, COROS & Apple, with GPS track & heatmap visualization | [dailysync.cn](https://dailysync.cn) |
-| **Lumtrk (光迹)** | Global 2D/3D personal fitness & GPS heatmap product across Web, iOS & Android | [lumtrk.com](https://lumtrk.com) |
+| **Lumtrk** | Global 2D/3D personal fitness & GPS heatmap product on the Web | [lumtrk.com](https://lumtrk.com) |
 | **DailySync (Open Source)** | Open-source edition of DailySync | [gooin/dailysync-rev](https://github.com/gooin/dailysync-rev) |
 | **PSEQSL** | Amateur radio QSL card & logbook platform | [pseqsl.com](https://pseqsl.com) |
 
