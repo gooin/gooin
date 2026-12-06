@@ -5,7 +5,7 @@
 **Frontend & Full-Stack Developer · GIS Data Visualization · Marathon Runner**
 
 [![Website](https://img.shields.io/website?color=0ab9e6&label=Blog&style=flat-square&up_message=vyzt.dev&down_message=vyzt.dev&url=https%3A%2F%2Fvyzt.dev)](https://vyzt.dev)
-[![DailySync](https://img.shields.io/badge/Garmin-DailySync-007ACC?style=flat-square&logo=garmin&logoColor=white)](https://dailysync.vyzt.dev/)
+[![DailySync](https://img.shields.io/badge/Garmin-DailySync-007ACC?style=flat-square&logo=garmin&logoColor=white)](https://dailysync.cn)
 [![Strava](https://img.shields.io/badge/Strava-Athlete-FC4C02?style=flat-square&logo=strava&logoColor=white)](https://www.strava.com/athletes/84396978)
 [![Strava Club](https://img.shields.io/badge/Strava%20Club-FourTimes-FC4C02?style=flat-square&logo=strava&logoColor=white)](https://www.strava.com/clubs/dailysync)
 
@@ -25,10 +25,9 @@
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **Garmin DailySync** | Cross-platform Garmin activity sync, GPS track & heatmap visualization platform | [App](https://dailysync.vyzt.dev/) · [Web](https://github.com/gooin/daily-sync-frontend-reborn) · [Mobile (Expo)](https://github.com/gooin/daily-sync-mobile) |
-| **DailySync Heatmap Engine** | High-performance GPS track ingestion and heatmap tile rendering powered by FastAPI & Datashader | [Repo](https://github.com/gooin/daily-sync-heatmap-engine) |
-| **DailySync Serverless** | Backend services built with TypeScript on Cloudflare Workers | [Repo](https://github.com/gooin/daily-sync-backend-cf-serverless) |
-| **PSEQSL** | Amateur radio QSL card & logbook frontend | [Repo](https://github.com/gooin/pseqsl-frontend) |
+| **Garmin DailySync** | Cross-platform Garmin activity sync, GPS track & heatmap visualization platform | [dailysync.cn](https://dailysync.cn) |
+| **DailySync (Open Source)** | Open-source edition of DailySync | [gooin/dailysync-rev](https://github.com/gooin/dailysync-rev) |
+| **PSEQSL** | Amateur radio QSL card & logbook platform | [pseqsl.com](https://pseqsl.com) |
 
 ---
 
@@ -62,16 +61,38 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gooin&layout=compact&theme=transparent&hide_border=true" />
 </div>
 
-### 📊 Weekly Development Breakdown
+### 📊 Weekly Development & AI Breakdown
 
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     6 hrs 53 mins         🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   32.37 %
-TypeScript   6 hrs 13 mins         🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   29.19 %
-Java         3 hrs 2 mins          🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.30 %
-Python       1 hr 39 mins          🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   07.75 %
-Other        1 hr 25 mins          🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   06.69 %
+⏱️ Last 7 Days: 41 hrs 1 min  |  Daily Avg: 5 hrs 51 mins  |  🤖 AI Sessions: 117  |  💬 Prompts: 728
+
+Languages:
+TypeScript           10 hrs 28 mins     🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  25.55 %
+Markdown             9 hrs 20 mins      🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  22.75 %
+Bash                 3 hrs              🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  07.32 %
+JavaScript           1 hr 12 mins       🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  02.95 %
+Python               40 mins            🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  01.64 %
+
+AI Coding vs Manual:
+AI Coding            40 hrs 27 mins     🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟨  98.63 %
+AI Lines             29,842 lines       🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟨  99.28 %
+Human Lines          215 lines          ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  00.72 %
+
+AI Models (by Lines):
+Trae                 11,055 lines       🟩🟩🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  38.08 %
+Codex-Vscode         8,424 lines        🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  29.02 %
+Codex-Exec           7,206 lines        🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  24.82 %
+GPT                  1,552 lines        🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  05.35 %
+Gemini               728 lines          🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  02.51 %
+
+Editors:
+Trae                 21 hrs 14 mins     🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  51.78 %
+Antigravity Desktop  11 hrs 45 mins     🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  28.65 %
+VS Code              3 hrs 56 mins      🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  09.61 %
+Codex Vscode         2 hrs 15 mins      🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  05.50 %
+DataGrip             1 hr 21 mins       🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  03.33 %
 ```
 
 <!--END_SECTION:waka-->
