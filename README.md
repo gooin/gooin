@@ -4,7 +4,6 @@
 
 **Frontend & Full-Stack Developer · GIS Data Visualization · Marathon Runner**
 
-[![Website](https://img.shields.io/website?color=0ab9e6&label=Blog&style=flat-square&up_message=vyzt.dev&down_message=vyzt.dev&url=https%3A%2F%2Fvyzt.dev)](https://vyzt.dev)
 [![DailySync](https://img.shields.io/badge/Garmin-DailySync-007ACC?style=flat-square&logo=garmin&logoColor=white)](https://dailysync.cn)
 [![Strava](https://img.shields.io/badge/Strava-Athlete-FC4C02?style=flat-square&logo=strava&logoColor=white)](https://www.strava.com/athletes/84396978)
 [![Strava Club](https://img.shields.io/badge/Strava%20Club-FourTimes-FC4C02?style=flat-square&logo=strava&logoColor=white)](https://www.strava.com/clubs/dailysync)
