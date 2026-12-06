@@ -5,6 +5,7 @@
 **Frontend & Full-Stack Developer · GIS Data Visualization · Marathon Runner**
 
 [![DailySync](https://img.shields.io/badge/DailySync-dailysync.cn-007ACC?style=flat-square)](https://dailysync.cn)
+[![Lumtrk](https://img.shields.io/badge/Lumtrk-lumtrk.com-6366F1?style=flat-square)](https://lumtrk.com)
 [![Strava](https://img.shields.io/badge/Strava-Athlete-FC4C02?style=flat-square&logo=strava&logoColor=white)](https://www.strava.com/athletes/84396978)
 [![Strava Club](https://img.shields.io/badge/Strava%20Club-FourTimes-FC4C02?style=flat-square&logo=strava&logoColor=white)](https://www.strava.com/clubs/dailysync)
 
@@ -25,6 +26,7 @@
 | Project | Description | Links |
 | :--- | :--- | :--- |
 | **DailySync** | Cross-platform workout sync across Garmin, COROS & Apple, with GPS track & heatmap visualization | [dailysync.cn](https://dailysync.cn) |
+| **Lumtrk (光迹)** | Global 2D/3D personal fitness & GPS heatmap product across Web, iOS & Android | [lumtrk.com](https://lumtrk.com) |
 | **DailySync (Open Source)** | Open-source edition of DailySync | [gooin/dailysync-rev](https://github.com/gooin/dailysync-rev) |
 | **PSEQSL** | Amateur radio QSL card & logbook platform | [pseqsl.com](https://pseqsl.com) |
 
